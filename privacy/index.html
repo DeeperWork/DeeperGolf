@@ -34,11 +34,11 @@ a { color: inherit; }
 <li>We get no data from the app. We do not collect, sell or share personal data.</li>
 </ul>
 <h2>Data the app uses on your phone</h2>
-<p><strong>Videos.</strong> You record a video in the app or you select videos from your gallery. The app reads these videos to find the golfer, the club and the ball. The app records video without sound. It does not ask for the microphone.</p>
+<p><strong>Videos.</strong> You record a video in the app or you select videos from your gallery. On Android, you can also share a video to DeeperGolf from another app. The app reads these videos to find the golfer, the club and the ball. The recorder in the app records video without sound. The app does not ask for the microphone. If the recorder of the Android app cannot open the camera, the app opens the camera app of your phone. That app can record sound.</p>
 <p><strong>Body position data.</strong> The app calculates the positions of body joints in each video (a skeleton) to measure the movement. This data is used only for the lesson. It is not used to identify a person.</p>
 <p><strong>Settings that you enter.</strong> For example the camera view, right or left hand, body height, putt length and slope.</p>
-<p><strong>Motion sensors.</strong> During a recording in the app, the app reads the gravity and rotation sensors of the phone to know how the camera leans.</p>
-<p><strong>Lessons.</strong> Scores, measurements, coaching text, key pictures and skeleton videos.</p>
+<p><strong>Motion sensors.</strong> During a recording in the app, the app reads the gravity and rotation sensors of the phone to know how the camera leans. The Android app keeps these values and the data of the camera lens on your phone. They stay when you delete a lesson. Clear the storage of the app or uninstall it to delete them.</p>
+<p><strong>Lessons.</strong> Scores, measurements, coaching text, key pictures, skeleton videos and a copy of the part of your video that shows the shot.</p>
 <h2 id="iphone">iPhone app: data that MediaPipe sends to Google</h2>
 <p>This section applies only to the iPhone app. The Android app sends nothing.</p>
 <p>The iPhone app finds the body in a video with MediaPipe, a software library of Google. The analysis runs on your phone. When the app starts an analysis, the library sends data about its own performance and use to Google. Google gives no setting to stop this.</p>
@@ -51,16 +51,18 @@ a { color: inherit; }
 <h2>Where the data is kept</h2>
 <ul>
 <li>Lessons and settings are kept in the private storage of the app on your phone.</li>
-<li>On Android, a video that you record in the app is saved in your gallery, in the folder Movies/DeeperGolf/Recordings.</li>
+<li>On Android 10 or later, a video that you record in the app is saved in your gallery, in the folder Movies/DeeperGolf/Recordings. On Android 9, the recording stays in the storage of the app.</li>
+<li>On iPhone, the recording is saved in Photos. If that is not possible, it stays in the app, and the app tries again at the next start.</li>
 <li>A skeleton video is saved in your gallery (on Android: folder Movies/DeeperGolf) only when you tap Save.</li>
 <li>If the backup function of your Android phone is on, Android can include app data in the backup of your Google account. Google controls that backup under its own privacy policy. We have no access to it.</li>
-<li>If iCloud Backup is on for your iPhone, Apple can include app data in that backup. Apple controls that backup under its own privacy policy. We have no access to it.</li>
+<li>On iPhone, the app keeps lessons and recordings out of the iCloud backup. If iCloud Backup is on, Apple can include other app data, for example settings, in that backup. Apple controls that backup under its own privacy policy. We have no access to it.</li>
 </ul>
 <h2>Sharing</h2>
 <p>The Android app sends nothing by itself. The iPhone app sends only the MediaPipe data that the section above describes. When you tap Share, the phone opens its share window and you select the app that gets the video or the data file. The privacy policy of that app then applies.</p>
 <h2>Permissions</h2>
 <ul>
 <li><strong>Camera:</strong> to record a video in the app. You can refuse it and upload videos from your gallery instead.</li>
+<li><strong>Add to Photos (iPhone):</strong> to save your recordings and lesson videos in Photos. With this permission the app can only add videos. It cannot read your other photos or videos.</li>
 <li>The app selects gallery videos with the photo picker of the phone. It gets access only to the videos that you select.</li>
 </ul>
 <h2>How to delete your data</h2>
